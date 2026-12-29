@@ -2,19 +2,28 @@
 
 把以往旅行的 GPX 或 CSV 导入手机，出发时再记下今天的路线。几年后，翻到那一天，看看自己从哪条街走到了海边。回到电脑前，还能把一趟趟行程放在一起，慢慢积成自己的足迹地图。
 
-[**下载 Android ARM64 · 1.11.0 预览版**](https://github.com/Sense-Uesugi/Chrona-Android/releases/download/v1.11.0-preview.1/Chrona-1.11.0-android-arm64-preview.apk)　[安装与校验](DOWNLOAD.md)　[Windows 版](https://github.com/Sense-Uesugi/Chrona-Windows)　[English](README.en.md)
+[**下载 Android ARM64 · 1.15.2 预览版**](https://github.com/Sense-Uesugi/Chrona-Android/releases/download/v1.15.2-preview.1/Chrona-1.15.2-android-arm64-preview.apk)　[安装与校验](DOWNLOAD.md)　[Windows 版](https://github.com/Sense-Uesugi/Chrona-Windows)　[English](README.en.md)
 
-> **36.64 MiB，试用签名。** 尚未验证 ARM64 真机。已装同版且使用正常可继续用。请先另存重要记录，遇到冲突请保留旧应用，勿卸载或清空数据。
+> **36.75 MiB，试用签名，尚未验证 ARM64 真机。** 更新前结束并保存记录，另存重要原件和 GPX。如果提示卸载、清空存储或签名冲突，请取消并保留原应用。
 
-[查看版本说明](https://github.com/Sense-Uesugi/Chrona-Android/releases/tag/v1.11.0-preview.1) · [已测范围与限制](guide/version.md) · [示例路线](guide/example.md) · [反馈](CONTRIBUTING.md)
+[查看版本说明](https://github.com/Sense-Uesugi/Chrona-Android/releases/tag/v1.15.2-preview.1) · [已测范围与限制](guide/version.md) · [示例路线](guide/example.md) · [反馈](CONTRIBUTING.md)
 
 <p align="center">
-  <a href="images/record.png"><img src="images/record.png" alt="手机正在记录，绿色的线从橙色起点延伸到蓝色的最新位置" width="31%"></a>
-  <a href="images/resume.png"><img src="images/resume.png" alt="继续记录后，画面上方两段绿线之间保留了缺口" width="31%"></a>
-  <a href="images/saved.png"><img src="images/saved.png" alt="结束并保存后，行程详情显示 99 个点，422 米，跨度 2 分 53 秒" width="31%"></a>
+  <a href="images/v115-map.png"><img src="images/v115-map.png" width="31%" alt="本地足迹地图，按年、月、日查看记录"></a>
+  <a href="images/v115-tracks.png"><img src="images/v115-tracks.png" width="31%" alt="全体轨迹和行程分开查看，可搜索和筛选"></a>
+  <a href="images/v115-playback.png"><img src="images/v115-playback.png" width="31%" alt="回放一段骑行，底部可以逐点查看"></a>
 </p>
 
-<p align="center">开始记录　·　暂停后继续　·　保存回看<br>Android 模拟器中的虚构路线。点图可放大。<br>Natural Earth 数据 · GeoNames 地名（CC BY 4.0）</p>
+<p align="center">按日期看地图　·　找到那趟路　·　回放一段骑行</p>
+
+*1.15.2 手机界面示例，使用虚构路线和[本地参考图](MAPS.md)。点图可放大。*
+
+## 1.15.2 有哪些变化
+
+- **多看一点地图**　有轨迹时，点“导入”左边的四角图标进入 **只看地图**，点 **退出** 或按系统返回键恢复。打开 **轨迹** 可搜索、筛选，点一段就能回放。[新版图解](guide/version.md#找回一段路)
+- **记录和导入分开找**　新录制默认放进 **全体轨迹**，导入文件默认也列入 **行程**。保存前可以改，重复导入保留原来的归类。[按归类导出 GPX](guide/export.md)
+- **中途坐下来休息**　可以开启 **静止省电**，默认关闭。起步时可能漏记一小段，出发前可点 **立即定位**。[怎样使用](guide/record.md#静止省电)
+- **检查路线空白**　地图默认隐藏相隔很久的可疑连线，里程与导出不变。日期栏右侧能选免登录在线底图。服务商会收到浏览区域的请求，EOX 2025 影像仅限非商业使用。[底图与署名](MAPS.md)
 
 ## 选一个起点
 
@@ -30,7 +39,7 @@
 
 | 你手里的文件 | 保存前看什么 |
 | --- | --- |
-| GPX | 核对行程数、段数和点数，尤其是中途暂停过的路线。确认后点 **导入到资料库**。 |
+| GPX | 核对轨迹数、段数和点数，尤其是中途暂停过的路线。确认后点 **导入到资料库**。 |
 | CSV | 按导出工具的说明确认坐标为 WGS84，选对经度、纬度、时间列和时间单位。点 **生成样本预览**，核对熟悉的时间和位置，再点 **完整校验此文件**。通过后点 **保存到资料库**。 |
 
 只想看格式，可以在保存前取消。**确认入库后，移出回顾仍会保留轨迹和原文。** 手边没有文件，也可以看[一份虚构路线的导入效果](guide/example.md#在手机上打开这份-gpx)。
@@ -39,7 +48,7 @@
 
 ## 在路上记录，回来再看
 
-点 **记录 → 授权精确位置 → 开始记录**。等点数增加再出发。中途点 **暂停记录**，回来点 **继续记录**，两段之间会留出空白。到达后点 **结束并保存**。
+点 **记录 → 授权精确位置 → 开始记录**。等点数增加再出发。中途点 **暂停记录**，回来点 **继续记录**，两段之间会留出空白。到达后点 **结束并保存**。按默认设置保存后会回到本地地图，点 **轨迹 → 全体轨迹** 找到新记录。
 
 锁屏或切换应用后，手机仍可能继续采集。要停止，请主动暂停或结束。遇到中断，先[查看草稿状态](guide/record.md#如果途中被打断)。
 

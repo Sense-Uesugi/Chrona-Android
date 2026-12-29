@@ -15,7 +15,9 @@ body:
       label: 当时在做什么
       options:
         - 安装或覆盖升级
+        - 打开应用或返回列表
         - 定位或开始记录
+        - 静止省电与恢复记录
         - 锁屏或切换应用
         - 暂停、继续或恢复草稿
         - 结束并保存
@@ -31,12 +33,12 @@ body:
     attributes:
       label: 使用环境
       description: 知道多少写多少。不需要设备编号、账号或精确时间。
-      placeholder: "例如 Chrona 1.11.0、Android 15、WebView 版本、机型系列"
+      placeholder: "例如 Chrona 1.15.2、Android 15、WebView 版本、机型系列"
   - type: textarea
     id: actions
     attributes:
       label: 怎样操作
-      description: 提供按钮顺序即可。记录问题可以写采样间隔、通知是否开启、锁屏大约多久。文件问题请说明格式和所选的导出按钮。
+      description: 提供按钮顺序即可。记录问题可以写采样间隔、通知和静止省电是否开启、锁屏大约多久。文件问题请说明格式和所选的导出按钮。
       placeholder: "例如 选择 3 秒档，开始记录，点数增加后锁屏约两分钟，再亮屏。"
     validations:
       required: true

@@ -1,20 +1,20 @@
 [手机首页](README.md) / 试用包
 
-# Android 1.11.0 · 下载与安装
+# Android 1.15.2 · 下载与安装
 
-适合在 **ARM64 安卓手机** 上导入旧记录、主动记录一趟旅行，再导出到电脑。此 APK 使用试用签名，版本码与早期同版试用包相同。请先查看下方注意事项。
+适合在 **ARM64 安卓手机** 上导入旧记录、主动记录一趟旅行，再导出到电脑。沿用首发 APK 的应用标识和试用签名，版本码从 `1011000` 提升到 `1015002`。请先查看下方注意事项。
 
 ## 安装前先保护旧资料
 
-- 已装 1.11.0 且用得正常，可以继续用。**同一版本号也可能有不同的试用构建**，不必为看示例重复安装。
-- 使用旧版时，先结束并保存进行中的记录，另存[导入原件和重要 GPX](guide/export.md)。手机暂不支持整库备份恢复，备注和标签请另留副本。
+- 从 1.11.0 更新时请保留旧应用，尝试直接覆盖。首发版与本版只做了包级对照，尚未在 ARM64 实体手机上直接升级。已装相同的 1.15.2 预览包无需重复安装。
+- 使用旧版时，先结束并保存进行中的记录，另存[导入原件和重要 GPX](guide/export.md)。手机暂不支持整库备份恢复，备注和标签请另留副本。新版会转换较早版本的录制草稿，请先保存旧草稿，勿依赖降级找回。
 - 请核对来源与签名。仅在系统识别为更新且没有冲突时按需继续。若提示卸载、清除数据或签名不兼容，请取消，保留原应用和资料。**卸载或清除存储会丢失本机资料和草稿。** 不要为试装关闭设备保护。
 
 ## 下载手机预览版
 
-[**下载 ARM64 APK · 36.64 MiB**](https://github.com/Sense-Uesugi/Chrona-Android/releases/download/v1.11.0-preview.1/Chrona-1.11.0-android-arm64-preview.apk) · [GitHub 发布页](https://github.com/Sense-Uesugi/Chrona-Android/releases/tag/v1.11.0-preview.1) · [文件校验表](https://github.com/Sense-Uesugi/Chrona-Android/releases/download/v1.11.0-preview.1/SHA256SUMS.txt)
+[**下载 ARM64 APK · 36.75 MiB**](https://github.com/Sense-Uesugi/Chrona-Android/releases/download/v1.15.2-preview.1/Chrona-1.15.2-android-arm64-preview.apk) · [GitHub 发布页](https://github.com/Sense-Uesugi/Chrona-Android/releases/tag/v1.15.2-preview.1) · [文件校验表](https://github.com/Sense-Uesugi/Chrona-Android/releases/download/v1.15.2-preview.1/SHA256SUMS.txt)
 
-请选 `Chrona-1.11.0-android-arm64-preview.apk`。GitHub 自动生成的 **Source code** 压缩包只有文档和示例，无法安装到手机。
+请选 `Chrona-1.15.2-android-arm64-preview.apk`。GitHub 自动生成的 **Source code** 压缩包只有文档和示例，无法安装到手机。
 
 ## 第一次打开
 
@@ -25,37 +25,37 @@
 
 ## 核对这份文件
 
-**36.64 MiB**　38,424,904 字节
+**36.75 MiB**　38,539,592 字节
 
-文件名为 `Chrona-1.11.0-android-arm64-preview.apk`。
+文件名为 `Chrona-1.15.2-android-arm64-preview.apk`。
 
 SHA-256
 
-`cadac8bdef56cd8157196bdd534b754438e90917dddbb19e0c7e099025a4e8b9`
+`46145742551c24845582a9e52f86db90bbab1fb950604990390aab291e372630`
 
 在下载文件所在目录打开 Windows PowerShell，执行下面一行。使用其他设备时，可用可信的本地 SHA-256 校验工具检查安装包，无需上传文件。
 
 把输出的 64 位摘要与上面逐位比对，字母大小写不影响结果。如果不一致，请停止使用。校验只说明文件是否相同，仍需确认来源。
 
 ```powershell
-(Get-FileHash -Algorithm SHA256 -LiteralPath '.\Chrona-1.11.0-android-arm64-preview.apk').Hash
+(Get-FileHash -Algorithm SHA256 -LiteralPath '.\Chrona-1.15.2-android-arm64-preview.apk').Hash
 ```
 
-应用标识为 `app.lifemap.desktop`，版本码 `1011000`。试用签名证书的 SHA-256 指纹如下，它与上面用于核对整份 APK 的摘要用途不同。
+应用标识为 `app.lifemap.desktop`，版本码 `1015002`。试用签名证书的 SHA-256 指纹如下，它与上面用于核对整份 APK 的摘要用途不同。
 
 `438F37BB1458695A77F4304B10643C3B9B2DE3B5824DF0D1D721A4F16A7A33CD`
 
 ## 验证范围
 
-已核对 ARM64 包的架构、版本、试用签名、权限和界面资源。Android 15 的 x86_64 模拟器上，配套构建已试过从旧版更新、同版本覆盖、保留草稿、短时熄屏和通知栏暂停。**尚未在 ARM64 实体手机验证安装、更新、长时间锁屏记录或耗电。** 重要行程请继续保留原来的记录方式。[版本与限制](guide/version.md)
+已核对 ARM64 包的架构、签名、标识、版本、权限与界面资源。配套的 Android 15 x86_64 模拟器从 1.14.0 更新到本版后，保留了虚构行程和显示设置。刚启动时自动查找控件有时超时。**未验证 ARM64 真机安装、覆盖升级、锁屏续航和读屏操作。** 重要行程请保留原来的记录方式。[已测范围与限制](guide/version.md)
 
 ## 资料与校验附件
 
-只用软件时下载上面的主程序包即可。示例完全可选，拿到自己的 GPX 或 CSV 就可以开始。包内说明保留了打包时的审阅字样。公开试用范围见[试用条款](TERMS.md)。
+只用软件时下载上面的主程序包即可。示例完全可选，拿到自己的 GPX 或 CSV 就可以开始。示例文件和第三方源码包沿用首发版本，文件名或说明可能保留当时的版本号。公开试用范围见[试用条款](TERMS.md)。
 
-- Android 第三方软件声明　[`Chrona-1.11.0-Android-THIRD-PARTY-NOTICES.txt`](https://github.com/Sense-Uesugi/Chrona-Android/releases/download/v1.11.0-preview.1/Chrona-1.11.0-Android-THIRD-PARTY-NOTICES.txt)
-- 第三方 MPL 组件源码　[`Third-party-MPL-2.0-sources-Windows-1.12.0-Android-1.11.0.zip`](https://github.com/Sense-Uesugi/Chrona-Android/releases/download/v1.11.0-preview.1/Third-party-MPL-2.0-sources-Windows-1.12.0-Android-1.11.0.zip)
-- 可选示例文件合集　[`Chrona-sample-trips.zip`](https://github.com/Sense-Uesugi/Chrona-Android/releases/download/v1.11.0-preview.1/Chrona-sample-trips.zip)
-- 以上四份文件（含主程序包）的 SHA-256 清单　[`SHA256SUMS.txt`](https://github.com/Sense-Uesugi/Chrona-Android/releases/download/v1.11.0-preview.1/SHA256SUMS.txt)
+- Android 第三方软件声明　[`Chrona-1.15.2-Android-THIRD-PARTY-NOTICES.txt`](https://github.com/Sense-Uesugi/Chrona-Android/releases/download/v1.15.2-preview.1/Chrona-1.15.2-Android-THIRD-PARTY-NOTICES.txt)
+- 第三方 MPL 组件源码　[`Third-party-MPL-2.0-sources-Windows-1.12.0-Android-1.11.0.zip`](https://github.com/Sense-Uesugi/Chrona-Android/releases/download/v1.15.2-preview.1/Third-party-MPL-2.0-sources-Windows-1.12.0-Android-1.11.0.zip)
+- 可选示例文件合集　[`Chrona-sample-trips.zip`](https://github.com/Sense-Uesugi/Chrona-Android/releases/download/v1.15.2-preview.1/Chrona-sample-trips.zip)
+- 以上四份文件（含主程序包）的 SHA-256 清单　[`SHA256SUMS.txt`](https://github.com/Sense-Uesugi/Chrona-Android/releases/download/v1.15.2-preview.1/SHA256SUMS.txt)
 
 [第三方软件说明](THIRD-PARTY.md) · [内置地图与联网服务](MAPS.md) · [Windows 版](DESKTOP.md) · [反馈](CONTRIBUTING.md)
